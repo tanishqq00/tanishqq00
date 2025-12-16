@@ -1,4 +1,4 @@
-# Hi there 👋
+# Hi there! 👋
 
 I'm **Tanishq Thakur**, an engineering student passionate about  **Problem Solving, Machine Learning, and System Design**. I enjoy understanding how things work under the hood  from algorithms  to real-world data-driven systems.
 
@@ -56,19 +56,15 @@ I'm **Tanishq Thakur**, an engineering student passionate about  **Problem Solvi
 
 <table>
   <tr>
-    <td colspan="2">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=tanishqq00&theme=tokyonight&hide_border=true&area=true" width="100%" />
-    </td>
-  </tr>
-  <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishqq00&layout=donut&theme=tokyonight&hide_border=true&langs_count=6&exclude_repo=" />
+      <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tanishqq00&theme=tokyonight" width="100%" />
     </td>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=tanishqq00&show_icons=true&theme=tokyonight&hide_border=true" />
+      <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tanishqq00&theme=tokyonight" width="100%" />
     </td>
   </tr>
 </table>
+
 
 
 
