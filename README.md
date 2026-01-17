@@ -12,10 +12,10 @@ I'm **Tanishq Thakur**, an engineering student passionate about  **Problem Solvi
 
 
 
-- 🧠 Strong focus on **DSA & core CS fundamentals**
-- 📊 Building **Machine Learning & Deep Learning models**
-- ⚡ Interested in **real-world systems** (markets, pricing, data flows)
-- 🛠️ Exploring **AI and cloud-native technologies**
+-  Strong focus on **DSA & core CS fundamentals**
+-  Building **Machine Learning & Deep Learning models**
+-  Interested in **real-world systems** (markets, pricing, data flows)
+-  Exploring **AI and cloud-native technologies**
 
 
 
